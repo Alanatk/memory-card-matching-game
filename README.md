@@ -1,4 +1,4 @@
-# Memory Card Matching Game 
+# Memory Card Matching Game   
 
 A responsive Memory Card Matching Game built with React and Vite for the frontend internship assignment.
 
